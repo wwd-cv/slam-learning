@@ -16,3 +16,13 @@
 
 ## 踩的坑
 - 检验题暴露 C++ 基础不牢，靠逐题补讲和复测过关
+
+## C++ 补课（零基础重捋）
+- 手打 11 个练习：变量打印、运算判断、循环、函数、struct、class、vector/string、map、引用指针、智能指针、const/auto/范围 for/Lambda
+- map 类比带名字的储物柜，智能指针类比带自动退房的房卡
+- 学会读编译警告：statement has no effect 是漏了调用括号
+
+## C++ 补课（零基础重捋）
+- 手打 11 个练习：变量打印、运算判断、循环、函数、struct、class、vector/string、map、引用指针、智能指针、const/auto/范围 for/Lambda
+- map 类比带名字的储物柜，智能指针类比带自动退房的房卡
+- 学会读编译警告：statement has no effect 是漏了调用括号
