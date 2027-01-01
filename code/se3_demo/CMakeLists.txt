@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(se3_demo)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Eigen3 REQUIRED)
+add_executable(se3_demo main.cpp)
+target_link_libraries(se3_demo Eigen3::Eigen)
